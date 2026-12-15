@@ -12,7 +12,9 @@ L'installateur n'est pas signé. Si Windows affiche « Windows a protégé votre
 
 ## Mettre à jour
 
-Télécharge la nouvelle version au même endroit et lance-la : elle remplace l'ancienne. Tes données (ferme, Yakkadex…) sont gardées.
+À partir de la 0.1.3, l'appli se met à jour toute seule : quand une nouvelle version sort, elle se télécharge en arrière-plan, puis un bandeau en bas à droite propose de redémarrer pour l'installer. Tes données (ferme, Yakkadex…) sont gardées.
+
+Si tu as une version plus ancienne, installe une fois la dernière version à la main (étapes ci-dessus).
 
 ## Désinstaller
 
